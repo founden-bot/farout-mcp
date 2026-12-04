@@ -18,6 +18,9 @@ Return one experience in full: operator price and inclusions, season and dates, 
 ### `compare_trek_operators`
 Compare every operator selling major multi-day treks on Viator (Kilimanjaro routes, Everest Base Camp, Annapurna, Inca Trail and more) side by side: rating, review count, days, shared vs private group size, lowest price per person, KPAP porter-welfare status on Kilimanjaro, early-booking offers, and dated holiday/2027 pages in English, Spanish, German, and French.
 
+### `find_expedition_departures`
+Find multi-day guided treks and summit climbs with open departures for the Christmas and New Year holidays or a given month, filtered by group size (1 to 12 people), flight time from a starting city, region and language (en, es, fr, de). Returns exact open start dates, the best-reviewed operator, per-person and whole-group prices, and booking comparison pages.
+
 ## Configuration
 
 ### Claude Desktop / Cursor / Windsurf / VS Code
