@@ -1,47 +1,83 @@
-# FarOut MCP Server
+# FarOut MCP Server (v2.0.0)
 
-Remote, read-only Streamable HTTP Model Context Protocol (MCP) server for [FarOut](https://farout.now): a source-cited catalogue of 600+ intense, bookable adventure experiences and multi-day guided expeditions across 60+ countries.
+Remote, keyless, read-only Streamable HTTP Model Context Protocol (MCP) server for [FarOut](https://farout.now): structured 2027 pricing, live open departure dates, permit deadlines, operator comparisons, and medical evacuation insurance rules across 672+ verified multi-day expeditions, treks, climbs, polar voyages, safaris, and dive liveaboards.
 
-- **Endpoint:** `https://farout.now/mcp`
-- **Transport:** Streamable HTTP (no authentication required)
-- **Official MCP Registry:** `now.farout/experiences`
+- **Endpoint:** `https://farout.now/api/mcp`
+- **Transport:** Streamable HTTP (JSON-RPC 2.0, stateless POST, MCP 2025-03-26)
+- **Authentication:** None (public, read-only, keyless; every tool declares `readOnlyHint: true`)
+- **Official MCP Registry:** `now.farout/experiences` (v2.0.0)
+- **Discovery Metadata:** [`.well-known/mcp.json`](https://farout.now/.well-known/mcp.json) | [`.well-known/agent-card.json`](https://farout.now/.well-known/agent-card.json) | [`openapi.json`](https://farout.now/openapi.json) | [`llms.txt`](https://farout.now/llms.txt)
 - **Documentation:** [farout.now/mcp-server](https://farout.now/mcp-server)
 
-## Tools
+## Quick Install
 
-### `find_experiences`
-Rank FarOut's checked experiences against what a traveller wants: kind (`skill`, `intense`, `access`, `ordeal`, `nature`), month or dates, budget, starting city, and maximum flight time. Returns operator-cited prices, seasons or exact dates, estimated flight time, and booking pages.
+### Claude Code
+```bash
+claude mcp add --transport http farout https://farout.now/api/mcp
+```
 
-### `get_experience`
-Return one experience in full: operator price and inclusions, season and dates, duration, gateway airport, requirements, the catch, and the operator page where facts were read.
+### Gemini CLI
+```bash
+gemini mcp add --transport http farout https://farout.now/api/mcp
+```
 
-### `compare_trek_operators`
-Compare every operator selling major multi-day treks on Viator (Kilimanjaro routes, Everest Base Camp, Annapurna, Inca Trail and more) side by side: rating, review count, days, shared vs private group size, lowest price per person, KPAP porter-welfare status on Kilimanjaro, early-booking offers, and dated holiday/2027 pages in English, Spanish, German, and French.
+### Claude (Web & Desktop Custom Connectors)
+Open **Settings > Connectors > Add custom connector** and enter:
+- **Name:** `FarOut`
+- **Remote MCP server URL:** `https://farout.now/api/mcp`
 
-### `find_expedition_departures`
-Find multi-day guided treks and summit climbs with open departures for the Christmas and New Year holidays or a given month, filtered by group size (1 to 12 people), flight time from a starting city, region and language (en, es, fr, de). Returns exact open start dates, the best-reviewed operator, per-person and whole-group prices, and booking comparison pages.
-
-## Configuration
-
-### Claude Desktop / Cursor / Windsurf / VS Code
-
+### Cline / Cursor / Windsurf / VS Code
 ```json
 {
   "mcpServers": {
     "farout": {
-      "url": "https://farout.now/mcp"
+      "url": "https://farout.now/api/mcp",
+      "type": "streamableHttp"
     }
   }
 }
 ```
 
-## Coverage
+See [`llms-install.md`](./llms-install.md) for automated agent setup instructions.
 
-- **Multi-day expeditions:** [English](https://farout.now/expeditions), [Spanish](https://farout.now/es/expediciones), [German](https://farout.now/de/expeditionen), [French](https://farout.now/fr/expeditions)
-- **Holiday departures (20 Dec to 6 Jan):** [English](https://farout.now/expeditions/christmas-new-year), [Spanish](https://farout.now/es/expediciones/navidad), [German](https://farout.now/de/expeditionen/weihnachten), [French](https://farout.now/fr/expeditions/noel)
-- **2027 early-booking hub:** [farout.now/expeditions/2027](https://farout.now/expeditions/2027)
-- **Open dataset:** [farout.now/api/dataset](https://farout.now/api/dataset) (JSON and CSV)
+## 20 Read-Only Tools (v2.0.0)
 
-## Licence
+| Tool | Purpose |
+| --- | --- |
+| `find_experiences` | Rank 672+ verified experiences by kind, month, budget, starting city, and flight time |
+| `get_experience` | Return full verified pricing, inclusions, season, gateway airport, and operator source for one experience |
+| `compare_trek_operators` | Compare operators side by side across Kilimanjaro, Everest Base Camp, Annapurna, Inca Trail, Patagonia, Serengeti, and gorilla treks |
+| `find_expedition_departures` | Find multi-day guided treks, safaris, and climbs across 70 routes with open 2027 dates |
+| `search_expeditions` | Filter 2027 bookable expeditions by region (`himalayas`, `africa`, `patagonia`, `andes`, `polar`, `alps`, `oceans`), budget, month, and altitude |
+| `estimate_expedition_budget` | Calculate itemized 2027 USD totals (land, permits, tips, flights) for flagship routes |
+| `check_permit_windows` | Check 2027 weather ratings, permit quotas, sell-out lead times, and altitude profiles |
+| `compare_expedition_operators` | Compare verified direct and network operators across 12 flagship 2027 destinations |
+| `estimate_evacuation_coverage` | Determine altitude, polar, or marine medical evacuation coverage requirements (Global Rescue, Squaremouth, SafetyWing, Faye) |
+| `plan_2027_expedition` | Return curated 2027 monthly, seasonal, and budget expedition planners (Under-$3K, Under-$5K, $5K-$15K, Jan-Dec) |
+| `get_bucket_list_route_guide` | Return flagship 2027 bucket-list route guides (Antarctica, Galapagos, Kilimanjaro, EBC, Inca Trail, Patagonia, Svalbard, TMB) |
+| `calculate_gear_insurance_budget` | Compute itemized 2027 budget with gear rental vs buy and altitude insurance |
+| `match_2027_expedition_route` | Score and rank 12 flagship 2027 routes by travel month, altitude comfort, trip length, and budget |
+| `get_2027_permit_hub` | Return exact 2027 permit and refuge booking windows, sell-out risk, and verified operators |
+| `estimate_trek_budget_and_insurance` | Calculate itemized 2027 guided vs self-guided budget and exact evacuation policy thresholds |
+| `build_ultralight_pack_list` | Generate route-specific 2027 ultralight packing lists and rental checklists |
+| `get_trek_gear_kit_or_showdown` | Return 2027 gear-kit buyer hubs and side-by-side route showdowns |
+| `find_best_month_treks` | Find snow-free, monsoon-free world treks by 2027 calendar month, budget, and difficulty |
+| `get_trek_base_town_logistics` | Return base-town arrival, hut-booking, baggage, and transfer logistics for 10 flagship treks |
+| `compare_guided_vs_self_guided_trek` | Compare true 2027 guided vs self-guided all-in USD costs and permit deadlines |
+
+## Wave Season 2027 Coverage (Verified December 19, 2026)
+
+- **Wave Season 2027 Deals Hub:** [farout.now/january-deals](https://farout.now/january-deals) and [farout.now/deals](https://farout.now/deals)
+- **High-Ticket 2027 Benchmarks:** Antarctica voyages (from USD 7,900), Galapagos liveaboards (USD 5,795 to 6,950), Raja Ampat 10-night dive liveaboard (USD 6,040), Komodo 10-night liveaboard (USD 5,650), Middle Fork Salmon River 6-day expedition (USD 5,899), Kilimanjaro Lemosho direct (USD 1,650 to 1,899), Everest Base Camp direct (USD 1,450 to 1,690)
+- **Travel & Evacuation Insurance Hub:** [farout.now/insurance](https://farout.now/insurance)
+- **Open Dataset (CC BY 4.0):** [farout.now/api/dataset](https://farout.now/api/dataset) (JSON & CSV)
+
+## Example Prompts
+
+- *"Compare 2027 Kilimanjaro Lemosho operators and prices, and tell me the best booking months."*
+- *"Find $5,000 to $15,000 Wave Season expeditions for January to April 2027 across polar voyages and oceans/liveaboards."*
+- *"What helicopter evacuation insurance covers Everest Base Camp at 5,500m and how do Global Rescue and Squaremouth compare?"*
+
+## License
 
 MIT
