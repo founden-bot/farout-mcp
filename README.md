@@ -77,6 +77,8 @@ See [`llms-install.md`](./llms-install.md) for automated agent setup instruction
 - *"Compare 2027 Kilimanjaro Lemosho operators and prices, and tell me the best booking months."*
 - *"Find $5,000 to $15,000 Wave Season expeditions for January to April 2027 across polar voyages and oceans/liveaboards."*
 - *"What helicopter evacuation insurance covers Everest Base Camp at 5,500m and how do Global Rescue and Squaremouth compare?"*
+- *"Compare Arctic ice floating and self-drive husky safari operators in Rovaniemi and dog sledding from Tromso with open winter dates."*
+- *"Check 2027 Mount Kinabalu Via Ferrata, Mount Rinjani, and Queenstown Nevis Bungy prices, permits, and best months."*
 
 ## License
 
