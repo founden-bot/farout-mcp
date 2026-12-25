@@ -69,6 +69,9 @@ See [`llms-install.md`](./llms-install.md) for automated agent setup instruction
 
 - **Wave Season 2027 Deals Hub:** [farout.now/january-deals](https://farout.now/january-deals) and [farout.now/deals](https://farout.now/deals)
 - **High-Ticket 2027 Benchmarks:** Antarctica voyages (from USD 7,900), Galapagos liveaboards (USD 5,795 to 6,950), Raja Ampat 10-night dive liveaboard (USD 6,040), Komodo 10-night liveaboard (USD 5,650), Middle Fork Salmon River 6-day expedition (USD 5,899), Kilimanjaro Lemosho direct (USD 1,650 to 1,899), Everest Base Camp direct (USD 1,450 to 1,690)
+- **Winter-Sun Extreme Day Trips & Warm-Weather Skill Weeks (Jan-Mar 2027):** [farout.now/expeditions/winter-sun](https://farout.now/expeditions/winter-sun)
+- **Multilingual 2027 Expedition Hubs:** [Español](https://farout.now/es/expediciones/2027) | [Deutsch](https://farout.now/de/expeditionen/2027) | [Français](https://farout.now/fr/expeditions/2027)
+- **Learn 24 Wild Skills Solo:** [farout.now/learn](https://farout.now/learn)
 - **Travel & Evacuation Insurance Hub:** [farout.now/insurance](https://farout.now/insurance)
 - **Open Dataset (CC BY 4.0):** [farout.now/api/dataset](https://farout.now/api/dataset) (JSON & CSV)
 
@@ -76,7 +79,7 @@ See [`llms-install.md`](./llms-install.md) for automated agent setup instruction
 
 - *"Compare 2027 Kilimanjaro Lemosho operators and prices, and tell me the best booking months."*
 - *"Find $5,000 to $15,000 Wave Season expeditions for January to April 2027 across polar voyages and oceans/liveaboards."*
-- *"What helicopter evacuation insurance covers Everest Base Camp at 5,500m and how do Global Rescue and Squaremouth compare?"*
+- *"What helicopter evacuation insurance covers Everest Base Camp at 5,500m and how do SafetyWing, Faye, and Squaremouth compare?"*
 - *"Compare Arctic ice floating and self-drive husky safari operators in Rovaniemi and dog sledding from Tromso with open winter dates."*
 - *"Check 2027 Mount Kinabalu Via Ferrata, Mount Rinjani, and Queenstown Nevis Bungy prices, permits, and best months."*
 
