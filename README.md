@@ -1,13 +1,14 @@
 # FarOut MCP Server (v2.0.0)
 
-Remote, keyless, read-only Streamable HTTP Model Context Protocol (MCP) server for [FarOut](https://farout.now): structured 2027 pricing, live open departure dates, permit deadlines, operator comparisons, and medical evacuation insurance rules across 672+ verified multi-day expeditions, treks, climbs, polar voyages, safaris, and dive liveaboards.
+Remote, keyless, read-only Streamable HTTP Model Context Protocol (MCP) server for [FarOut](https://farout.now): structured 2027 pricing, live open departure dates, permit deadlines, operator comparisons, and medical evacuation insurance rules across 681 verified multi-day expeditions across 58 destination operator hubs, treks, climbs, polar voyages, safaris, and dive liveaboards.
 
 - **Endpoint:** `https://farout.now/api/mcp`
 - **Transport:** Streamable HTTP (JSON-RPC 2.0, stateless POST, MCP 2025-03-26)
 - **Authentication:** None (public, read-only, keyless; every tool declares `readOnlyHint: true`)
 - **Official MCP Registry:** `now.farout/experiences` (v2.0.0)
 - **Discovery Metadata:** [`.well-known/mcp.json`](https://farout.now/.well-known/mcp.json) | [`.well-known/agent-card.json`](https://farout.now/.well-known/agent-card.json) | [`openapi.json`](https://farout.now/openapi.json) | [`llms.txt`](https://farout.now/llms.txt)
-- **Documentation:** [farout.now/mcp-server](https://farout.now/mcp-server)
+- **Documentation:** [farout.now/mcp-server](https://farout.now/mcp-server) | [58 Destination Operator Hubs](https://farout.now/expeditions/operators)
+- **Postman API Network:** [FarOut 2027 Expedition & Adventure API (Public Workspace)](https://www.postman.com/faroutnow-3761510/farout-2027-expedition-adventure-api/overview)
 
 ## Quick Install
 
